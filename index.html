@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>node-js Repository</title>
+    <style>
+        /*  General Styles */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .container {
+            width: 80%;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* Header Styles */
+        header {
+            background-color: #2d86c6;
+            color: #fff;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+
+        /* Navigation Styles */
+        nav {
+            background-color: #333;
+            color: #fff;
+            padding: 10px 0;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            text-align: center;
+        }
+
+        nav li {
+            display: inline;
+            margin: 0 15px;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover {
+            color: #ddd;
+        }
+
+        /* Main Section Styles */
+        main {
+            padding: 30px 0;
+        }
+
+        section {
+            margin-bottom: 30px;
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        section h2 {
+            border-bottom: 2px solid #eee;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .feature {
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            text-align: center;
+        }
+
+        .feature i {
+            font-size: 3em; /* Larger icon size */
+            margin-bottom: 10px;
+            color: #2d86c6;
+        }
+
+        /* Call to Action Styles */
+        .cta {
+            background-color: #2d86c6;
+            color: #fff;
+            text-align: center;
+            padding: 40px 0;
+            border-radius: 8px;
+        }
+
+        .cta h2 {
+            margin-bottom: 20px;
+        }
+
+        .cta button {
+            background-color: #fff;
+            color: #2d86c6;
+            border: none;
+            padding: 15px 30px;
+            font-size: 1.2em;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+
+        .cta button:hover {
+            background-color: #ddd;
+        }
+
+        /* Footer Styles */
+        footer {
+            background-color: #333;
+            color: #fff;
+            text-align: center;
+            padding: 20px 0;
+            font-size: 0.9em;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .container {
+                width: 95%;
+            }
+
+            nav li {
+                display: block;
+                margin: 10px 0;
+            }
+        }
+
+        /* Interactive Styles */
+        .feature:hover {
+            transform: translateY(-5px);
+            transition: transform 0.3s ease;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+        }
+
+        /* Documentation Examples */
+        .code-snippet {
+            background-color: #f0f0f0;
+            padding: 15px;
+            border-radius: 5px;
+            overflow-x: auto; /* Add horizontal scroll for long code */
+            font-family: monospace;
+            font-size: 0.9em;
+            color: #222;
+        }
+
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>node-js Repository</h1>
+            <p>Modern JavaScript runtime built on Chrome's V8 JavaScript engine.</p>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#documentation">Documentation</a></li>
+            <li><a href="#community">Community</a></li>
+            <li><a href="#contribute">Contribute</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="about">
+            <div class="container">
+                <h2>About Node.js</h2>
+                <p>Node.js is an open-source, cross-platform JavaScript runtime environment that executes JavaScript code outside of a web browser. Node.js lets developers use JavaScript to write command line tools and for server-side scripting—running scripts server-side to produce dynamic web page content before the page is sent to the user's web browser.</p>
+                <p>Consequently, Node.js represents a "JavaScript everywhere" paradigm, unifying web application development around a single programming language, rather than different languages for server-side and client-side scripts.</p>
+            </div>
+        </section>
+
+        <section id="features">
+            <div class="container">
+                <h2>Key Features</h2>
+                <div class="features-grid">
+                    <div class="feature">
+                        <i class="fas fa-bolt"></i>
+                        <h3>Asynchronous & Event-Driven</h3>
+                        <p>Handles concurrent requests efficiently without blocking.</p>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-code"></i>
+                        <h3>JavaScript Everywhere</h3>
+                        <p>Use JavaScript for both front-end and back-end development.</p>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-npm"></i>
+                        <h3>NPM Package Manager</h3>
+                        <p>Access a vast ecosystem of open-source libraries and modules.</p>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-server"></i>
+                        <h3>Scalable & Efficient</h3>
+                        <p>Ideal for building high-performance, real-time applications.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="documentation">
+            <div class="container">
+                <h2>Documentation & Examples</h2>
+                <p>Get started with Node.js using the official documentation and explore practical examples.</p>
+
+                <h3>Example: Simple HTTP Server</h3>
+                <div class="code-snippet">
+                    <code>
+                    const http = require('http');
+
+                    const hostname = '127.0.0.1';
+                    const port = 3000;
+
+                    const server = http.createServer((req, res) => {
+                      res.statusCode = 200;
+                      res.setHeader('Content-Type

@@ -1,0 +1,247 @@
+/* ==========================================================================
+   Node.js Repository Styles - Modern & Responsive
+   ========================================================================== */
+
+/* ==========================================================================
+   1. CSS Custom Properties (Variables)
+   ========================================================================== */
+
+:root {
+  /* Colors */
+  --color-primary: #3399ff; /* Node.js Blue */
+  --color-secondary: #222;
+  --color-accent: #00c853; /* Success/Highlight */
+  --color-text-primary: #333;
+  --color-text-secondary: #777;
+  --color-background: #f9f9f9;
+  --color-background-secondary: #fff;
+  --color-border: #ddd;
+  --color-error: #f44336;
+
+  /* Typography */
+  --font-family-base: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+  --font-family-monospace: "SFMono-Regular", Consolas, "Liberation Mono", Menlo,
+    monospace;
+  --font-size-base: 16px;
+  --font-size-small: 0.875rem;
+  --font-size-large: 1.25rem;
+  --line-height-base: 1.6;
+
+  /* Spacing */
+  --spacing-unit: 1rem; /* 16px */
+  --spacing-small: calc(var(--spacing-unit) / 2); /* 8px */
+  --spacing-large: calc(var(--spacing-unit) * 2); /* 32px */
+
+  /* Border Radius */
+  --border-radius: 4px;
+  --border-radius-large: 8px;
+
+  /* Shadows */
+  --box-shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.12),
+    0 1px 2px rgba(0, 0, 0, 0.24);
+  --box-shadow-md: 0 3px 6px rgba(0, 0, 0, 0.16),
+    0 3px 6px rgba(0, 0, 0, 0.23);
+  --box-shadow-lg: 0 10px 20px rgba(0, 0, 0, 0.19),
+    0 6px 6px rgba(0, 0, 0, 0.23);
+
+  /* Transition Duration */
+  --transition-duration: 0.2s;
+  --transition-easing: ease-in-out;
+}
+
+/* ==========================================================================
+   2. General Styles & Resets
+   ========================================================================== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 100%; /* Set a base font size for easier rem calculations */
+  scroll-behavior: smooth; /* Enable smooth scrolling */
+}
+
+body {
+  font-family: var(--font-family-base);
+  font-size: var(--font-size-base);
+  line-height: var(--line-height-base);
+  color: var(--color-text-primary);
+  background-color: var(--color-background);
+  margin: 0;
+  padding: 0;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: 600;
+  line-height: 1.2;
+  margin-bottom: var(--spacing-small);
+}
+
+a {
+  color: var(--color-primary);
+  text-decoration: none;
+  transition: color var(--transition-duration) var(--transition-easing);
+}
+
+a:hover {
+  color: darken(var(--color-primary), 10%);
+}
+
+p {
+  margin-bottom: var(--spacing-unit);
+}
+
+ul,
+ol {
+  margin-top: 0;
+  margin-bottom: var(--spacing-unit);
+  padding-left: var(--spacing-unit);
+}
+
+code {
+  font-family: var(--font-family-monospace);
+  background-color: rgba(0, 0, 0, 0.05);
+  padding: var(--spacing-small);
+  border-radius: var(--border-radius);
+}
+
+pre {
+  background-color: rgba(0, 0, 0, 0.05);
+  padding: var(--spacing-unit);
+  border-radius: var(--border-radius);
+  overflow-x: auto;
+  font-family: var(--font-family-monospace);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* ==========================================================================
+   3. Layout - Mobile-First
+   ========================================================================== */
+
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: var(--spacing-unit);
+}
+
+/* Header */
+.header {
+  background-color: var(--color-background-secondary);
+  padding: var(--spacing-unit);
+  box-shadow: var(--box-shadow-sm);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.header__inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header__logo {
+  font-size: var(--font-size-large);
+  font-weight: bold;
+  color: var(--color-primary);
+}
+
+.header__nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+}
+
+.header__nav li {
+  margin-left: var(--spacing-unit);
+}
+
+/* Main Content */
+.main {
+  padding: var(--spacing-unit);
+}
+
+/* Footer */
+.footer {
+  background-color: var(--color-background-secondary);
+  padding: var(--spacing-unit);
+  text-align: center;
+  border-top: 1px solid var(--color-border);
+}
+
+/* ==========================================================================
+   4. Components - Buttons, Cards, etc.
+   ========================================================================== */
+
+.button {
+  display: inline-block;
+  padding: var(--spacing-small) var(--spacing-unit);
+  border: none;
+  border-radius: var(--border-radius);
+  font-size: var(--font-size-base);
+  cursor: pointer;
+  transition: background-color var(--transition-duration)
+      var(--transition-easing),
+    color var(--transition-duration) var(--transition-easing),
+    box-shadow var(--transition-duration) var(--transition-easing);
+}
+
+.button--primary {
+  background-color: var(--color-primary);
+  color: #fff;
+}
+
+.button--primary:hover {
+  background-color: darken(var(--color-primary), 10%);
+  box-shadow: var(--box-shadow-sm);
+}
+
+.button--secondary {
+  background-color: var(--color-secondary);
+  color: #fff;
+}
+
+.button--secondary:hover {
+  background-color: darken(var(--color-secondary), 10%);
+  box-shadow: var(--box-shadow-sm);
+}
+
+.card {
+  background-color: var(--color-background-secondary);
+  border-radius: var(--border-radius);
+  box-shadow: var(--box-shadow-sm);
+  padding: var(--spacing-unit);
+  margin-bottom: var(--spacing-unit);
+}
+
+/* ==========================================================================
+   5. Flexbox & Grid Layouts
+   ========================================================================== */
+
+/* Example Flexbox Layout */
+.feature-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-unit);
+}
+
+.feature-item {
+  flex: 1 1 300px; /*  Grow, Shrink, Base Width */
+  padding: var(--spacing-unit);
+  border: 1px solid var(--color-border);
+  border-radius: var
